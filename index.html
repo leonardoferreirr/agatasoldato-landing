@@ -392,6 +392,29 @@ strong{font-weight:600;color:var(--esp)}
 .tr__note{font-size:.8rem;color:rgba(248,243,235,.66);line-height:1.7;margin:0 0 1.4rem}
 .tr__end h3{margin-bottom:.6rem}
 .foot{border-top:1px solid rgba(208,172,128,.24)}
+/* ---------- e-books (Whop): the bundle on top, then two columns of rows ---------- */
+.lib{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,.8fr);gap:clamp(1.4rem,4vw,3.4rem);align-items:center;margin-top:clamp(2rem,4vw,3rem);padding:clamp(1.6rem,3.4vw,2.8rem);background:var(--pom);color:var(--ivory);border-radius:6px}
+.lib[hidden]{display:none}
+.lib .d{color:var(--ivory);font-size:clamp(1.8rem,3.2vw,2.5rem);line-height:1.1}
+.lib__sub{font-family:var(--ff-d);font-weight:500;font-size:clamp(1.1rem,1.7vw,1.35rem);line-height:1.35;color:var(--gold-2);margin:.5rem 0 .9rem}
+.lib__tx > p:last-child{font-size:.92rem;color:rgba(248,243,235,.84);max-width:34rem;text-wrap:balance}
+#ebooks .lead{text-wrap:balance}
+.lib__price{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .8rem}
+.lib__price b{font-family:var(--ff-d);font-weight:600;font-size:clamp(2.7rem,4.6vw,3.6rem);line-height:1;color:var(--ivory)}
+.lib__price span{font-size:.84rem;color:rgba(248,243,235,.8)}
+.lib__until{font-size:.84rem;color:var(--gold-2);margin:.6rem 0 1.2rem;line-height:1.5}
+.lib .btn{width:100%}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(2rem,5vw,4.4rem);margin-top:clamp(1.6rem,3vw,2.4rem)}
+.sh__g{font-size:clamp(1.35rem,2vw,1.65rem);color:var(--pom);margin-top:clamp(1.3rem,2.4vw,1.9rem);padding-bottom:.6rem;border-bottom:1px solid var(--gold-line)}
+.sh__ul{list-style:none}
+.sh__i{display:grid;grid-template-columns:minmax(0,1fr) 3rem 7.4rem;gap:.9rem;align-items:center;padding:.95rem 0;border-bottom:1px solid var(--line-soft)}
+.sh__i h4{font-family:var(--ff-b);font-weight:600;font-size:.93rem;line-height:1.35}
+.sh__i p{font-size:.82rem;line-height:1.5;color:var(--esp-2);margin-top:.15rem}
+.sh__i b{font-family:var(--ff-d);font-weight:600;font-size:1.4rem;line-height:1;text-align:right;color:var(--pom)}
+.sh__buy{padding:.85rem .5rem;font-size:.64rem;letter-spacing:.14em}
+.sh__fine{margin:clamp(1.6rem,3vw,2.2rem) auto 0;max-width:46rem;text-align:center;font-size:.82rem;line-height:1.6;color:var(--esp-2)}
+@media (max-width:860px){.lib,.sh{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.sh__i{grid-template-columns:minmax(0,1fr) auto;gap:.5rem .9rem}.sh__buy{grid-column:1/-1;padding:1rem}}
 </style>
 </head>
 <body>
@@ -408,6 +431,7 @@ strong{font-weight:600;color:var(--esp)}
       <a href="#packages" data-i18n="nav.packages">Packages</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
       <a href="#training" data-i18n="nav.training">Training</a>
+      <a href="#ebooks" data-i18n="nav.ebooks">E-Books</a>
       <!-- the header Book Now button is hidden on phones, so the menu carries the number -->
       <a class="nav__tel" href="tel:+15125025022" data-cta="menu">(512) 502-5022</a>
     </nav>
@@ -834,6 +858,64 @@ strong{font-weight:600;color:var(--esp)}
   </div>
 </section>
 
+<!-- ===================== E-BOOKS (Whop, 21/12) ===================== -->
+<section class="sec sec--ivory2" id="ebooks">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 class="d" data-i18n="sh.h2">PMU E-Books &amp; Practice Books</h2>
+      <p class="head__tag d" data-i18n="sh.tag">Study at Home, <em>at Your Own Pace.</em></p>
+      <p class="lead" data-i18n="sh.lead">Study guides from Agata Soldato's 12 years in permanent makeup. Instant PDF download.</p>
+    </div>
+    <!-- the holiday price ends Jan 1 (EN, PT) and Jan 6 (ES), 11:59 pm Central: the script hides this block after that -->
+    <article class="lib rv" id="library">
+      <div class="lib__tx">
+        <h3 class="d">PMU Holiday Library</h3>
+        <p class="lib__sub" data-i18n="sh.libs">10 e-books + 2 practice books + online mentorship</p>
+        <p data-i18n="sh.libd">Everything on this list, plus Agata's $99 online mentorship, in one purchase.</p>
+      </div>
+      <div class="lib__buy">
+        <p class="lib__price"><b>$197</b><span data-i18n="sh.libv">instead of $563 one by one</span></p>
+        <p class="lib__until" data-i18n="sh.libu">Until January 1, 11:59 pm Central Time</p>
+        <a class="btn btn--light" href="https://whop.com/agata-aesthetics-courses/pmu-holiday-library" target="_blank" rel="noopener" data-shop="pmu-holiday-library" data-i18n="sh.libc">Get the Library</a>
+      </div>
+    </article>
+    <div class="sh rv">
+      <div class="sh__col">
+        <h3 class="d sh__g" data-i18n="sh.g1">Brows</h3>
+        <ul class="sh__ul">
+          <li class="sh__i"><div><h4 id="sh-design">Brow Design E-Book</h4><p data-i18n="sh.d.design">Brow design and mapping.</p></div><b>$49</b><a class="btn btn--line sh__buy" id="buy-design" aria-labelledby="buy-design sh-design" href="https://whop.com/agata-aesthetics-courses/brow-design-e-book" target="_blank" rel="noopener" data-shop="brow-design-e-book" data-i18n="sh.buy">Buy</a></li>
+          <li class="sh__i"><div><h4 id="sh-ombre">Ombre Brows E-Book</h4><p data-i18n="sh.d.ombre">Ombre powder brows.</p></div><b>$49</b><a class="btn btn--line sh__buy" id="buy-ombre" aria-labelledby="buy-ombre sh-ombre" href="https://whop.com/agata-aesthetics-courses/ombre-brows-e-book" target="_blank" rel="noopener" data-shop="ombre-brows-e-book" data-i18n="sh.buy">Buy</a></li>
+          <li class="sh__i"><div><h4 id="sh-nano">Nano Brows E-Book</h4><p data-i18n="sh.d.nano">Nano hair-stroke brows.</p></div><b>$49</b><a class="btn btn--line sh__buy" id="buy-nano" aria-labelledby="buy-nano sh-nano" href="https://whop.com/agata-aesthetics-courses/nano-brows-e-book" target="_blank" rel="noopener" data-shop="nano-brows-e-book" data-i18n="sh.buy">Buy</a></li>
+        </ul>
+        <h3 class="d sh__g" data-i18n="sh.g2">Fix and Restore</h3>
+        <ul class="sh__ul">
+          <li class="sh__i"><div><h4 id="sh-removal">PMU Removal E-Book</h4><p data-i18n="sh.d.removal">Permanent makeup removal.</p></div><b>$49</b><a class="btn btn--line sh__buy" id="buy-removal" aria-labelledby="buy-removal sh-removal" href="https://whop.com/agata-aesthetics-courses/pmu-removal-e-book" target="_blank" rel="noopener" data-shop="pmu-removal-e-book" data-i18n="sh.buy">Buy</a></li>
+          <li class="sh__i"><div><h4 id="sh-areola">Areola Restoration Manual</h4><p data-i18n="sh.d.areola">Areola restoration tattooing.</p></div><b>$49</b><a class="btn btn--line sh__buy" id="buy-areola" aria-labelledby="buy-areola sh-areola" href="https://whop.com/agata-aesthetics-courses/areola-restoration-manual" target="_blank" rel="noopener" data-shop="areola-restoration-manual" data-i18n="sh.buy">Buy</a></li>
+          <li class="sh__i"><div><h4 id="sh-needles">Tattoo Needles Guide</h4><p data-i18n="sh.d.needles">Needle configurations and when to use each.</p></div><b>$24</b><a class="btn btn--line sh__buy" id="buy-needles" aria-labelledby="buy-needles sh-needles" href="https://whop.com/agata-aesthetics-courses/tattoo-needles-guide" target="_blank" rel="noopener" data-shop="tattoo-needles-guide" data-i18n="sh.buy">Buy</a></li>
+        </ul>
+      </div>
+      <div class="sh__col">
+        <h3 class="d sh__g" data-i18n="sh.g3">Lips and Eyes</h3>
+        <ul class="sh__ul">
+          <li class="sh__i"><div><h4 id="sh-lip">Lip Blush E-Book</h4><p data-i18n="sh.d.lip">The lip blush technique.</p></div><b>$49</b><a class="btn btn--line sh__buy" id="buy-lip" aria-labelledby="buy-lip sh-lip" href="https://whop.com/agata-aesthetics-courses/lip-blush-e-book" target="_blank" rel="noopener" data-shop="lip-blush-e-book" data-i18n="sh.buy">Buy</a></li>
+          <li class="sh__i"><div><h4 id="sh-eyeliner">Eyeliner E-Book</h4><p data-i18n="sh.d.eyeliner">Permanent eyeliner.</p></div><b>$49</b><a class="btn btn--line sh__buy" id="buy-eyeliner" aria-labelledby="buy-eyeliner sh-eyeliner" href="https://whop.com/agata-aesthetics-courses/eyeliner-e-book" target="_blank" rel="noopener" data-shop="eyeliner-e-book" data-i18n="sh.buy">Buy</a></li>
+        </ul>
+        <h3 class="d sh__g" data-i18n="sh.g4">Practice Books</h3>
+        <ul class="sh__ul">
+          <li class="sh__i"><div><h4 id="sh-pnano">Nano Brows Practice Book</h4><p data-i18n="sh.d.pnano">Print it and practice your strokes on paper.</p></div><b>$19</b><a class="btn btn--line sh__buy" id="buy-pnano" aria-labelledby="buy-pnano sh-pnano" href="https://whop.com/agata-aesthetics-courses/nano-brows-practice-book" target="_blank" rel="noopener" data-shop="nano-brows-practice-book" data-i18n="sh.buy">Buy</a></li>
+          <li class="sh__i"><div><h4 id="sh-ppowder">Powder Brows Practice Book</h4><p data-i18n="sh.d.ppowder">Print it and practice your shading on paper.</p></div><b>$15</b><a class="btn btn--line sh__buy" id="buy-ppowder" aria-labelledby="buy-ppowder sh-ppowder" href="https://whop.com/agata-aesthetics-courses/powder-brows-practice-book" target="_blank" rel="noopener" data-shop="powder-brows-practice-book" data-i18n="sh.buy">Buy</a></li>
+        </ul>
+        <h3 class="d sh__g" data-i18n="sh.g5">Business</h3>
+        <ul class="sh__ul">
+          <li class="sh__i"><div><h4 id="sh-sales">Sales and Customer Service E-Book</h4><p data-i18n="sh.d.sales">Sales and customer service for your beauty business.</p></div><b>$39</b><a class="btn btn--line sh__buy" id="buy-sales" aria-labelledby="buy-sales sh-sales" href="https://whop.com/agata-aesthetics-courses/sales-and-customer-service-e-book" target="_blank" rel="noopener" data-shop="sales-and-customer-service-e-book" data-i18n="sh.buy">Buy</a></li>
+          <li class="sh__i"><div><h4 id="sh-consult">PMU Consultation Guide</h4><p data-i18n="sh.d.consult">How to run a PMU client consultation.</p></div><b>$24</b><a class="btn btn--line sh__buy" id="buy-consult" aria-labelledby="buy-consult sh-consult" href="https://whop.com/agata-aesthetics-courses/pmu-consultation-guide" target="_blank" rel="noopener" data-shop="pmu-consultation-guide" data-i18n="sh.buy">Buy</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="sh__fine" data-i18n="sh.fine">Study guides only. They don't replace hands-on training or your state's licensing rules. Checkout is on Whop.</p>
+  </div>
+</section>
+
 </main>
 
 <!-- ===================== FOOTER ===================== -->
@@ -850,6 +932,7 @@ strong{font-weight:600;color:var(--esp)}
         <a href="#packages" data-i18n="nav.packages">Packages</a>
         <a href="#financing" data-i18n="nav.financing">Financing</a>
         <a href="#training" data-i18n="nav.training">Training</a>
+        <a href="#ebooks" data-i18n="nav.ebooks">E-Books</a>
       </nav>
     </div>
     <div class="foot__bot">
@@ -961,7 +1044,35 @@ pt:{
 "tr.endh":"Mais do que um curso de micropigmentação",
 "tr.end":"A mentoria da Agata foi desenhada para ajudar as alunas a entender tanto a arte quanto o negócio por trás da micropigmentação. O objetivo é desenvolver confiança técnica enquanto aprendem a atrair clientes, entregar uma experiência profissional, precificar serviços, divulgar com eficiência e construir um negócio sustentável.",
 "foot.note":"Micropigmentação • Tatuagem paramédica • Remoção de tatuagem a laser",
-"foot.privacy":"Política de Privacidade"
+"foot.privacy":"Política de Privacidade",
+"sh.g1":"Sobrancelhas",
+"sh.d.design":"Design e mapeamento de sobrancelhas.",
+"sh.d.ombre":"Sobrancelhas ombré, com efeito pó.",
+"sh.d.nano":"Nano brows, fio a fio.",
+"sh.g2":"Corrigir e restaurar",
+"sh.d.removal":"Remoção de micropigmentação.",
+"sh.d.areola":"Tatuagem de restauração de aréola.",
+"sh.d.needles":"Configurações de agulhas e quando usar cada uma.",
+"sh.g3":"Lábios e olhos",
+"sh.d.lip":"Micropigmentação labial (lip blush).",
+"sh.d.eyeliner":"Delineado permanente.",
+"sh.g4":"Cadernos de prática",
+"sh.d.pnano":"Imprima e treine seus traços no papel.",
+"sh.d.ppowder":"Imprima e treine o esfumado no papel.",
+"sh.g5":"Negócio",
+"sh.d.sales":"Vendas e atendimento para o seu negócio de beleza.",
+"sh.d.consult":"Como conduzir a consulta com a cliente de PMU.",
+"sh.buy":"Comprar",
+"sh.h2":"E-books e cadernos de prática de PMU",
+"sh.tag":"Estude em casa, <em>no seu ritmo.</em>",
+"sh.lead":"Guias de estudo dos 12 anos de Agata Soldato na micropigmentação. Download imediato em PDF.",
+"sh.libs":"10 e-books + 2 cadernos de prática + mentoria online",
+"sh.libd":"Tudo o que está nesta lista, mais a mentoria online de US$ 99 da Agata, em uma compra só. Os arquivos são em inglês.",
+"sh.libv":"em vez de US$ 563 comprando um por um",
+"sh.libu":"Até 1º de janeiro, 23h59 no horário de Austin",
+"sh.libc":"Quero a Library",
+"sh.fine":"São guias de estudo, em inglês. Não substituem o treinamento prático nem as regras de licença do seu estado. O pagamento é feito na Whop.",
+"nav.ebooks":"E-books"
 },
 es:{
 "cta.book":"Reservar una consulta",
@@ -1051,7 +1162,35 @@ es:{
 "tr.endh":"Más que un curso de micropigmentación",
 "tr.end":"La mentoría de Agata está diseñada para ayudar a las alumnas a entender tanto el arte como el negocio detrás de la micropigmentación. El objetivo es desarrollar confianza técnica mientras aprenden a atraer clientas, ofrecer una experiencia profesional, poner precio a sus servicios, promocionarse con eficacia y construir un negocio sostenible.",
 "foot.note":"Micropigmentación • Tatuaje paramédico • Eliminación láser de tatuajes",
-"foot.privacy":"Política de Privacidad"
+"foot.privacy":"Política de Privacidad",
+"sh.g1":"Cejas",
+"sh.d.design":"Diseño y mapeo de cejas.",
+"sh.d.ombre":"Cejas ombré, con efecto polvo.",
+"sh.d.nano":"Cejas nano, pelo a pelo.",
+"sh.g2":"Corregir y restaurar",
+"sh.d.removal":"Remoción de micropigmentación.",
+"sh.d.areola":"Restauración de areola con tatuaje.",
+"sh.d.needles":"Configuraciones de agujas y cuándo usar cada una.",
+"sh.g3":"Labios y ojos",
+"sh.d.lip":"Micropigmentación de labios (lip blush).",
+"sh.d.eyeliner":"Delineado permanente de ojos.",
+"sh.g4":"Cuadernos de práctica",
+"sh.d.pnano":"Imprímelo y practica tus trazos en papel.",
+"sh.d.ppowder":"Imprímelo y practica tu sombreado en papel.",
+"sh.g5":"Negocio",
+"sh.d.sales":"Ventas y atención al cliente para tu negocio de belleza.",
+"sh.d.consult":"Cómo hacer la consulta con la clienta de PMU.",
+"sh.buy":"Comprar",
+"sh.h2":"E-books y cuadernos de práctica de PMU",
+"sh.tag":"Estudia en casa, <em>a tu ritmo.</em>",
+"sh.lead":"Guías de estudio de los 12 años de Agata Soldato en maquillaje permanente. Descarga inmediata en PDF.",
+"sh.libs":"10 e-books + 2 cuadernos de práctica + mentoría online",
+"sh.libd":"Todo lo que está en esta lista, más la mentoría online de $99 de Agata, en una sola compra. Los archivos están en inglés por ahora: las versiones en español te llegan como actualización gratis.",
+"sh.libv":"en lugar de $563 comprando uno por uno",
+"sh.libu":"Hasta el 6 de enero, 11:59 pm, hora del centro de EE. UU.",
+"sh.libc":"Quiero la Library",
+"sh.fine":"Son guías de estudio, en inglés. No reemplazan la práctica presencial ni las normas de licencia de tu estado. El pago se hace en Whop.",
+"nav.ebooks":"E-books"
 }};
 
 /* ============================================================
@@ -1115,6 +1254,17 @@ function applyLang(l){
   $$('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
   try{ localStorage.setItem('ama-lang', l); }catch(e){}
   buildFaq();
+  libraryDeadline();
+}
+
+/* ============================================================
+   PMU Holiday Library: the price ends Jan 1 for EN and PT and
+   Jan 6 for ES, 11:59 pm Central. After that the block hides by
+   itself, so the site never shows an offer that is over.
+   ============================================================ */
+function libraryDeadline(){
+  const end = lang === 'es' ? '2027-01-07T06:00:00Z' : '2027-01-02T06:00:00Z';
+  $('#library').hidden = Date.now() >= Date.parse(end);
 }
 
 /* ============================================================

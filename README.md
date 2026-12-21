@@ -162,6 +162,7 @@ por ela no WhatsApp:
 | **30/09:** estrias saiu do ar até a foto chegar, comentado no HTML | seção SERVICES |
 | **30/09:** o trilho passou a andar 2x mais rápido que a rolagem | `PACE` no JS do trilho |
 | **19/10:** marca nova Agata Soldato Permanent Makeup: logo AS no menu e no rodapé, H1 "Agata Soldato / Permanent Makeup", nome trocado no parcelamento (EN/PT/ES), no rodapé e nas tags, ícone da aba com só o monograma AS | ver "Marca" no topo |
+| **21/12:** seção de e-books da Whop (`#ebooks`), depois dos cursos, com 12 produtos e a PMU Holiday Library. Links e preços do e-mail dela de 16/12. "E-Books" entrou no menu e no rodapé | ver "E-books (Whop)" |
 | **19/10:** política de privacidade em `/privacy-policy` (`privacy-policy.html`), texto dela copiado sem mudança (empresa "Agata Posh", vigência 11/10/2026, bloco de SMS com STOP/HELP). Link no rodapé, traduzido em PT/ES; a página em si é só em inglês | rodapé `.foot__bot` |
 
 As descrições dos quatro serviços separados não existem no documento: foram
@@ -169,6 +170,21 @@ quebradas a partir da descrição combinada que ele traz, sem palavra nova.
 
 **Ainda combinado num cartão só, de propósito:** "Laser Tattoo Removal & Permanent
 Makeup Removal". Ela não apontou esse, então fica como está.
+
+## E-books (Whop)
+
+Pedido dela em 14 e 16/12: vender o pacote de Natal e os e-books no site. A seção
+fica depois dos cursos e antes do rodapé, em EN, PT e ES.
+
+- **Estes 13 botões são a exceção à regra dos CTAs:** abrem o checkout da Whop em outra
+  aba, com `data-shop` no lugar de `data-cta`. Todo o resto continua ligando.
+- Os produtos ficam **escondidos** na loja da Whop: só o link direto funciona.
+- **O preço da Library tem prazo:** 1º de janeiro (EN e PT) e 6 de janeiro (ES), 23h59 de
+  Austin. O `libraryDeadline()` esconde o bloco sozinho depois disso, por idioma. Se ela
+  definir um preço para depois, é só trocar o texto e tirar a data.
+- US$ 563 é a soma dos 12 arquivos mais a mentoria de US$ 99. Mudou um preço, refaça a conta.
+- A linha "study guides only" é obrigatória em toda peça da Library.
+- As capas dos e-books não vieram, então a lista é só texto, no estilo dos pacotes.
 
 ## Featured Services: o trilho
 
