@@ -10,6 +10,7 @@
 <meta property="og:description" content="Three full days, one-on-one, in Austin, Texas.">
 <meta property="og:image" content="https://www.agataposh.com/assets/og-as.jpg">
 <meta name="theme-color" content="#712237">
+<meta name="robots" content="noindex">
 <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="/assets/favicon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -164,7 +165,7 @@ form .btn:disabled{opacity:.65;cursor:default}
 <section class="plum" id="apply"><div class="sign">
 <div><h2>Train <span style="white-space:nowrap">one-on-one</span> with Agata</h2>
 <div class="price">$3,000</div><p>per technique</p>
-<p>Fill in the form and Agata will get back to you about the training. You can also call.</p>
+<p id="lead">Fill in the form and Agata will get back to you about the training. You can also call.</p>
 <p class="call"><a href="tel:+15122514170">512-251-4170</a></p></div>
 <div>
 <form id="form" novalidate>
@@ -182,6 +183,7 @@ form .btn:disabled{opacity:.65;cursor:default}
 <p class="err" id="fail" role="alert"></p>
 <p class="fine">Both checkboxes are optional. Your details are used to reply to you about the training. Read the <a href="/privacy-policy">privacy policy</a>.</p>
 </form>
+<div class="done" id="soon" hidden><h2>Talk to Agata</h2><p>The online form opens soon. For now, call <a href="tel:+15122514170">512-251-4170</a> to ask about the training.</p></div>
 <div class="done" id="done" tabindex="-1" hidden><h2>Your details are in</h2><p>Agata will get back to you about the training. If you’d rather talk now, call <a href="tel:+15122514170">512-251-4170</a>.</p></div>
 </div></div></section>
 </main>
@@ -193,6 +195,7 @@ const VIDEO='/assets/training/training-v1.mp4';
 const CAPTIONS='';
 
 const $=i=>document.getElementById(i);
+if(!ENDPOINT){$('form').hidden=true;$('soon').hidden=false;$('lead').textContent='Call Agata to ask about the training.'}
 if(VIDEO){
   const v=document.createElement('video');
   Object.assign(v,{src:VIDEO,controls:true,playsInline:true,preload:'metadata',poster:'/assets/hero-lips.webp'});
